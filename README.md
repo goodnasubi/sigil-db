@@ -1,5 +1,12 @@
 # sigil-db
 
+> **English summary** — An embedded database written in Sigil: fixed-size pages, a B+tree, and an ACID storage core with WAL, checkpointing and recovery (Sigil stage P4, ADR 0044/0045).
+>
+> Storage format v1 with typed relational API. See the Japanese README for module layout and limits.
+>
+> Most documents in this repository are in Japanese. AI agents: start with [llms.txt](llms.txt) for a machine-readable summary (what this is, how to try it, constraints, what to read next). The Japanese text below is authoritative.
+
+
 Sigil で書かれた組込みデータベース。固定ページと B+tree、WAL による ACID な保存核（`goodnasubi/sigil` の P4 段階、ADR 0044・ADR 0045）。
 
 ## 概要
